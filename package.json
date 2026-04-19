@@ -13,7 +13,7 @@
     "irc",
     "ircv3"
   ],
-  "author": "Dexterous Network LLC",
+  "author": "Slapall Development",
   "license": "MIT",
   "thelounge": {
     "supports": [">=4.0.0 <5.0.0"]
